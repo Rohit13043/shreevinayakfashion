@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shree Vinayak Fashion</title>
+<meta name="description" content="Shree Vinayak Fashion, Bhilai. Sarees, lehengas, suits, kurtis and dupattas for weddings, festivals and every day. Open every day, 10 am to 11 pm, at Vivekanand Nagar, Kohka Road.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;600;700&family=Rozha+One&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ClothingStore",
+  "name": "Shree Vinayak Fashion",
+  "url": "https://shreevinayakfashion.com/",
+  "telephone": ["+916269233307", "+916269233306"],
+  "email": "shreevinayakfashion1@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Vivekanand Nagar, Kohka Road, Near Milestone School",
+    "addressLocality": "Bhilai",
+    "addressRegion": "Chhattisgarh",
+    "addressCountry": "IN"
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+    "opens": "10:00",
+    "closes": "23:00"
+  }
+}
+</script>
+<style>
+/* Layout idea: a fabric shop's counter. Wide bolts of cloth (pattern swatches) carry the colour;
+   the page itself stays quiet pista-green paper with peacock ink, rani pink for action, zari gold for trim. */
+:root {
+  --paper: #eef3ec;
+  --paper-2: #e1eadf;
+  --card: #f8fbf6;
+  --ink: #0f3238;
+  --ink-soft: #46626a;
+  --line: #c5d3c6;
+  --rani: #b3155a;
+  --rani-ink: #ffffff;
+  --zari: #8f6412;
+  --display: "Rozha One", "Noto Serif Devanagari", Georgia, serif;
+  --body: "Mukta", "Noto Sans Devanagari", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --wrap: 1120px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --paper: #0b2226;
+    --paper-2: #10303a;
+    --card: #123038;
+    --ink: #eaf2ea;
+    --ink-soft: #a9c0bd;
+    --line: #27484f;
+    --rani: #ef4f93;
+    --rani-ink: #2a0414;
+    --zari: #e0b25a;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #0b2226;
+  --paper-2: #10303a;
+  --card: #123038;
+  --ink: #eaf2ea;
+  --ink-soft: #a9c0bd;
+  --line: #27484f;
+  --rani: #ef4f93;
+  --rani-ink: #2a0414;
+  --zari: #e0b25a;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--body);
+  font-size: 17px;
+  line-height: 1.6;
+}
+img, svg { max-width: 100%; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--rani); outline-offset: 3px; border-radius: 4px; }
+h1, h2, h3 { font-family: var(--display); font-weight: 400; line-height: 1.12; margin: 0; text-wrap: balance; }
+h1 { font-size: clamp(2.4rem, 6vw, 4.4rem); }
+h2 { font-size: clamp(1.8rem, 3.6vw, 2.6rem); }
+h3 { font-size: 1.3rem; }
+p { margin: 0; }
+.wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 20px; }
+section { padding: 64px 0; }
+.lede { color: var(--ink-soft); max-width: 60ch; }
+.sec-head { display: flex; flex-direction: column; gap: 10px; margin-bottom: 32px; }
+.band { background: var(--paper-2); }
+
+/* zari trim: the woven gold border on a saree edge */
+.trim {
+  height: 10px;
+  background:
+    repeating-linear-gradient(90deg, var(--zari) 0 6px, transparent 6px 12px) top / 100% 2px no-repeat,
+    repeating-linear-gradient(45deg, var(--zari) 0 3px, transparent 3px 9px) center / 100% 4px no-repeat,
+    repeating-linear-gradient(90deg, var(--zari) 0 6px, transparent 6px 12px) bottom / 100% 2px no-repeat;
+}
+
+/* header */
+.top {
+  position: sticky; top: 0; z-index: 10;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+}
+.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding-top: 12px; padding-bottom: 12px; }
+.brand { display: flex; align-items: baseline; gap: 10px; text-decoration: none; }
+.brand b { font-family: var(--display); font-weight: 400; font-size: 1.45rem; letter-spacing: .01em; }
+.brand span { font-family: var(--display); color: var(--zari); font-size: 1rem; }
+nav { display: flex; gap: 4px 20px; flex-wrap: wrap; align-items: center; }
+nav a { text-decoration: none; font-weight: 500; padding: 4px 0; border-bottom: 2px solid transparent; }
+nav a:hover { border-bottom-color: var(--zari); }
+
+.btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  font: 600 1rem var(--body);
+  padding: 12px 22px; border-radius: 999px;
+  text-decoration: none; cursor: pointer;
+  border: 2px solid var(--rani);
+  background: var(--rani); color: var(--rani-ink);
+}
+.btn:hover { filter: brightness(1.08); }
+.btn.ghost { background: transparent; color: var(--ink); border-color: var(--ink); }
+.btn.small, nav a.btn { padding: 7px 16px; font-size: .95rem; border: 2px solid var(--rani); }
+
+/* hero */
+.hero { padding: 56px 0 64px; }
+.hero .wrap { display: grid; grid-template-columns: 1.05fr .95fr; gap: 48px; align-items: center; }
+.hero-copy { display: flex; flex-direction: column; gap: 20px; align-items: flex-start; }
+.hindi { font-family: var(--display); color: var(--zari); font-size: 1.25rem; }
+.hero h1 em { font-style: normal; color: var(--rani); }
+.cta { display: flex; gap: 12px; flex-wrap: wrap; }
+.open { font-weight: 600; color: var(--zari); }
+.bolts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; height: 420px; }
+.bolts .sw { border-radius: 4px 4px 60px 4px; }
+.bolts .sw:nth-child(1) { margin-top: 40px; }
+.bolts .sw:nth-child(2) { margin-bottom: 40px; }
+.bolts .sw:nth-child(3) { margin-top: 70px; }
+.bolts .sw:nth-child(4) { margin-bottom: 20px; }
+
+/* fabric swatches: --c base cloth, --m motif colour */
+.sw { position: relative; overflow: hidden; background-color: var(--c); min-height: 150px; }
+.sw::after { /* zari border along the bottom edge */
+  content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 22%;
+  background:
+    repeating-linear-gradient(90deg, #f1d58a 0 8px, #b8862b 8px 16px) top / 100% 3px no-repeat,
+    repeating-linear-gradient(135deg, #e7c46a 0 5px, #9c6f1c 5px 10px);
+  opacity: .95;
+}
+.sw.bandhani { background-image: radial-gradient(circle, var(--m) 0 2.2px, transparent 3px), radial-gradient(circle, var(--m) 0 2.2px, transparent 3px); background-size: 22px 22px; background-position: 0 0, 11px 11px; }
+.sw.leheriya { background-image: repeating-linear-gradient(55deg, transparent 0 10px, var(--m) 10px 14px, transparent 14px 22px, color-mix(in srgb, var(--m) 55%, transparent) 22px 24px); }
+.sw.checks { background-image: repeating-linear-gradient(0deg, color-mix(in srgb, var(--m) 70%, transparent) 0 2px, transparent 2px 26px), repeating-linear-gradient(90deg, color-mix(in srgb, var(--m) 70%, transparent) 0 2px, transparent 2px 26px); }
+.sw.buti { background-image: radial-gradient(ellipse 5px 8px, var(--m) 0 98%, transparent 100%); background-size: 34px 40px; }
+.sw.stripe { background-image: repeating-linear-gradient(90deg, transparent 0 18px, var(--m) 18px 21px, transparent 21px 26px, var(--m) 26px 27px); }
+.sw.jaal { background-image: radial-gradient(circle at 50% 50%, transparent 0 9px, var(--m) 9px 10.5px, transparent 11px); background-size: 24px 24px; }
+
+/* what the store stocks */
+.cats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.cat { display: grid; grid-template-columns: 96px 1fr; background: var(--card); border: 1px solid var(--line); }
+.cat .sw { min-height: 0; }
+.cat .sw::after { height: 100%; width: 14px; left: auto; right: 0; }
+.cat > div:last-child { padding: 18px 18px 20px; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.cat p { color: var(--ink-soft); font-size: .98rem; line-height: 1.45; }
+a.cat { text-decoration: none; }
+a.cat .go { color: var(--rani); font-weight: 600; }
+a.cat:hover .go { text-decoration: underline; }
+
+/* services */
+.services { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; border-top: 2px solid var(--ink); }
+.services > div { padding: 22px 20px 6px 0; display: flex; flex-direction: column; gap: 8px; }
+.services p { color: var(--ink-soft); font-size: .98rem; }
+
+/* visit */
+.visit { display: grid; grid-template-columns: 1fr 1fr; gap: 32px 48px; align-items: stretch; }
+.visit > * { min-width: 0; }
+dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 12px 24px; }
+dt { font-weight: 600; }
+dd { margin: 0; color: var(--ink-soft); overflow-wrap: anywhere; }
+dd a { color: var(--ink); font-weight: 500; }
+
+.mapcard { display: flex; flex-direction: column; background: var(--card); border: 1px solid var(--line); min-height: 380px; }
+.map {
+  position: relative; flex: 1; min-height: 260px;
+  display: flex; align-items: center; justify-content: center; padding: 24px;
+  background-color: var(--paper);
+  background-image:
+    repeating-linear-gradient(0deg, transparent 0 47px, var(--line) 47px 48px),
+    repeating-linear-gradient(90deg, transparent 0 47px, var(--line) 47px 48px);
+}
+.map iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.place {
+  display: flex; flex-direction: column; align-items: center; gap: 4px; text-align: center;
+  background: var(--card); border: 1px solid var(--line); padding: 18px 24px; line-height: 1.4;
+}
+.place svg { color: var(--rani); margin-bottom: 4px; }
+.place b { font-family: var(--display); font-weight: 400; font-size: 1.2rem; }
+.place span { color: var(--ink-soft); font-size: .98rem; }
+.map-bar { display: flex; align-items: center; justify-content: space-between; gap: 10px 16px; flex-wrap: wrap; padding: 12px 16px; border-top: 1px solid var(--line); }
+.map-bar > a:first-child { font-weight: 600; }
+
+form { margin-top: 40px; background: var(--card); border: 1px solid var(--line); padding: 24px; display: grid; grid-template-columns: 1fr 1fr; gap: 14px 20px; }
+form > * { min-width: 0; }
+form h3, form .wide { grid-column: 1 / -1; }
+label { display: flex; flex-direction: column; gap: 4px; font-weight: 500; font-size: .95rem; }
+input, select, textarea {
+  font: 400 1rem var(--body); color: var(--ink);
+  background: var(--paper); border: 1.5px solid var(--line); border-radius: 6px;
+  padding: 10px 12px; width: 100%;
+}
+textarea { min-height: 90px; resize: vertical; }
+form .send { display: flex; align-items: center; gap: 10px 16px; flex-wrap: wrap; }
+form small { color: var(--ink-soft); }
+
+footer { background: var(--ink); color: var(--paper); }
+footer .wrap { display: flex; justify-content: space-between; gap: 12px 32px; flex-wrap: wrap; padding-top: 28px; padding-bottom: 28px; font-size: .95rem; }
+footer b { font-family: var(--display); font-weight: 400; font-size: 1.15rem; }
+
+@media (max-width: 900px) {
+  .hero .wrap, .visit { grid-template-columns: 1fr; }
+  .bolts { height: 260px; }
+  .cats { grid-template-columns: repeat(2, 1fr); }
+  .services { grid-template-columns: repeat(2, 1fr); }
+  .mapcard { min-height: 340px; }
+}
+@media (max-width: 520px) {
+  section { padding: 44px 0; }
+  .top { position: static; }
+  .cats { grid-template-columns: 1fr; }
+  nav { gap: 2px 16px; font-size: .95rem; }
+  .services { grid-template-columns: 1fr; }
+  form { grid-template-columns: 1fr; padding: 18px; }
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top"><b>Shree Vinayak Fashion</b><span lang="hi">श्री विनायक</span></a>
+    <nav aria-label="Main">
+      <a href="#in-store">In store</a>
+      <a href="#services">Services</a>
+      <a href="#visit">Visit us</a>
+      <a class="btn small" target="_blank" rel="noopener" href="https://wa.me/916269233306?text=Namaste!%20I%20would%20like%20to%20know%20more%20about%20your%20collection.">WhatsApp us</a>
+    </nav>
+  </div>
+</header>
+<div class="trim" aria-hidden="true"></div>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-copy">
+        <span class="hindi" lang="hi">॥ श्री गणेशाय नमः ॥</span>
+        <h1>Dressed for every <em>shubh</em> occasion.</h1>
+        <p class="lede">Sarees, lehengas, suits and kurtis chosen piece by piece for weddings, festivals and everyday wear. Visit us on Kohka Road, Bhilai, or message us for photos, prices and availability.</p>
+        <div class="cta">
+          <a class="btn" target="_blank" rel="noopener" href="https://wa.me/916269233306?text=Namaste!%20I%20would%20like%20to%20know%20more%20about%20your%20collection.">Ask on WhatsApp</a>
+          <a class="btn ghost" href="#visit">Find the store</a>
+        </div>
+        <p class="open">Open every day, 10 am to 11 pm</p>
+      </div>
+      <div class="bolts" aria-hidden="true">
+        <div class="sw bandhani" style="--c:#b3155a;--m:#ffe9a8"></div>
+        <div class="sw leheriya" style="--c:#0f5a66;--m:#f3c64f"></div>
+        <div class="sw buti" style="--c:#e2a12a;--m:#7a1238"></div>
+        <div class="sw checks" style="--c:#6a1b4d;--m:#f0cf7a"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="in-store" class="band">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>What you'll find in store</h2>
+        <p class="lede">The full range is at the shop. Message us if you want to check something before you come.</p>
+      </div>
+      <div class="cats">
+        <div class="cat">
+          <div class="sw bandhani" style="--c:#b3155a;--m:#ffe9a8" aria-hidden="true"></div>
+          <div><h3>Sarees</h3><p>Silk, georgette, cotton and chiffon, from daily wear to bridal.</p></div>
+        </div>
+        <div class="cat">
+          <div class="sw jaal" style="--c:#8c1230;--m:#f0cf7a" aria-hidden="true"></div>
+          <div><h3>Lehengas</h3><p>Bridal and party lehenga cholis with matching dupattas.</p></div>
+        </div>
+        <div class="cat">
+          <div class="sw buti" style="--c:#0f5a66;--m:#f3c64f" aria-hidden="true"></div>
+          <div><h3>Suits &amp; dress material</h3><p>Stitched salwar suits and unstitched sets ready for your tailor.</p></div>
+        </div>
+        <div class="cat">
+          <div class="sw stripe" style="--c:#e2a12a;--m:#7a1238" aria-hidden="true"></div>
+          <div><h3>Kurtis</h3><p>Straight, A-line and Anarkali kurtis for office and outings.</p></div>
+        </div>
+        <div class="cat">
+          <div class="sw leheriya" style="--c:#2c7a4b;--m:#ffe9a8" aria-hidden="true"></div>
+          <div><h3>Dupattas</h3><p>Bandhani, leheriya and embroidered dupattas to finish a set.</p></div>
+        </div>
+        <a class="cat" target="_blank" rel="noopener" href="https://wa.me/916269233306?text=Namaste!%20I%20am%20looking%20for%20something%20specific.">
+          <div class="sw checks" style="--c:#3b2a6b;--m:#f0cf7a" aria-hidden="true"></div>
+          <div><h3>Something specific?</h3><p>Tell us the occasion, colour and budget.</p><span class="go">Ask on WhatsApp</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>More than the rack</h2>
+      </div>
+      <div class="services">
+        <div><h3>Wedding shopping</h3><p>Bring the family. We lay out bridal and trousseau options together so you can compare.</p></div>
+        <div><h3>Fall, pico &amp; blouse</h3><p>Leave your saree with us for finishing and blouse stitching to your measurements.</p></div>
+        <div><h3>Shop on video call</h3><p>Can't visit? We show pieces live on a WhatsApp video call and hold what you choose.</p></div>
+        <div><h3>Bulk &amp; gifting</h3><p>Matching sets for functions and gift orders. Tell us the quantity and budget.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="trim" aria-hidden="true"></div>
+
+  <section id="visit" class="band">
+    <div class="wrap">
+      <div class="visit">
+        <div>
+          <div class="sec-head">
+            <h2>Visit the store</h2>
+            <p class="lede">Drop in, call, or send a message. For bridal shopping, tell us your date so we can keep pieces ready.</p>
+          </div>
+          <dl>
+            <dt>Address</dt>
+            <dd>Vivekanand Nagar, Kohka Road,<br>Near Milestone School, Bhilai, Chhattisgarh</dd>
+            <dt>Hours</dt>
+            <dd>Open every day, 10 am to 11 pm</dd>
+            <dt>Phone</dt>
+            <dd><a href="tel:+916269233307">+91 62692 33307</a><br><a href="tel:+916269233306">+91 62692 33306</a></dd>
+            <dt>WhatsApp</dt>
+            <dd><a target="_blank" rel="noopener" href="https://wa.me/916269233306">+91 62692 33306</a></dd>
+            <dt>Email</dt>
+            <dd><a href="mailto:shreevinayakfashion1@gmail.com">shreevinayakfashion1@gmail.com</a></dd>
+          </dl>
+        </div>
+
+        <div class="mapcard">
+          <!-- On the live site a Google map with the shop pinned loads over this panel (see script below). -->
+          <div class="map" id="map">
+            <div class="place">
+              <svg viewBox="0 0 24 32" width="30" height="40" aria-hidden="true"><path d="M12 0C5.4 0 0 5.3 0 11.8 0 20.6 12 32 12 32s12-11.4 12-20.2C24 5.3 18.6 0 12 0z" fill="currentColor"/><circle cx="12" cy="12" r="4.5" fill="var(--card)"/></svg>
+              <b>Shree Vinayak Fashion</b>
+              <span>Vivekanand Nagar, Kohka Road<br>Near Milestone School, Bhilai</span>
+            </div>
+          </div>
+          <div class="map-bar">
+            <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Shree%20Vinayak%20Fashion%2C%20Vivekanand%20Nagar%2C%20Kohka%20Road%2C%20Bhilai%2C%20Chhattisgarh">Open in Google Maps</a>
+            <a class="btn small" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=Shree%20Vinayak%20Fashion%2C%20Vivekanand%20Nagar%2C%20Kohka%20Road%2C%20Bhilai%2C%20Chhattisgarh">Get directions</a>
+          </div>
+        </div>
+      </div>
+
+      <form id="enquiry" novalidate>
+        <h3>Send an enquiry</h3>
+        <label for="f-name">Your name
+          <input id="f-name" name="name" autocomplete="name">
+        </label>
+        <label for="f-interest">Looking for
+          <select id="f-interest" name="interest">
+            <option>Sarees</option>
+            <option>Lehengas</option>
+            <option>Suits &amp; dress material</option>
+            <option>Kurtis</option>
+            <option>Dupattas</option>
+            <option>Wedding shopping</option>
+            <option>Bulk or gifting order</option>
+          </select>
+        </label>
+        <label class="wide" for="f-msg">Details
+          <textarea id="f-msg" name="msg" placeholder="Occasion, colours, budget, date needed"></textarea>
+        </label>
+        <div class="wide send">
+          <a class="btn" id="f-send" href="https://wa.me/916269233306" target="_blank" rel="noopener">Open in WhatsApp</a>
+          <small>This opens WhatsApp with your message filled in. Press send there.</small>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span><b>Shree Vinayak Fashion</b></span>
+    <span>Kohka Road, Bhilai. Open every day, 10 am to 11 pm.</span>
+    <span>&copy; <span id="yr">2026</span> Shree Vinayak Fashion</span>
+  </div>
+</footer>
+
+<script>
+/* The WhatsApp number (country code + number, digits only). It also appears in the wa.me links in the HTML above. */
+var WHATSAPP = "916269233306";
+/* What Google Maps searches for to place the pin. Replace with the shop's exact "latitude,longitude" for a fixed pin. */
+var MAP_QUERY = "Shree Vinayak Fashion, Vivekanand Nagar, Kohka Road, Bhilai, Chhattisgarh";
+
+document.getElementById("yr").textContent = new Date().getFullYear();
+
+/* Live Google map. It loads when the page is opened directly; inside another page's frame the address panel stays. */
+(function () {
+  var framed;
+  try { framed = window.self !== window.top; } catch (e) { framed = true; }
+  if (framed) return;
+  var f = document.createElement("iframe");
+  f.src = "https://www.google.com/maps?q=" + encodeURIComponent(MAP_QUERY) + "&z=16&output=embed";
+  f.title = "Google map with Shree Vinayak Fashion pinned";
+  f.loading = "lazy";
+  f.referrerPolicy = "no-referrer-when-downgrade";
+  f.allowFullscreen = true;
+  document.getElementById("map").appendChild(f);
+})();
+
+/* Enquiry form: keeps the WhatsApp link in step with what is typed. */
+var form = document.getElementById("enquiry"), send = document.getElementById("f-send");
+function refresh() {
+  var name = form.elements.name.value.trim(), msg = form.elements.msg.value.trim();
+  var text = "Namaste!" + (name ? " This is " + name + "." : "") + " I'm looking for: " + form.elements.interest.value + "." + (msg ? "\n" + msg : "");
+  send.href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(text);
+}
+form.addEventListener("input", refresh);
+form.addEventListener("submit", function (e) { e.preventDefault(); });
+refresh();
+</script>
+</body>
+</html>
